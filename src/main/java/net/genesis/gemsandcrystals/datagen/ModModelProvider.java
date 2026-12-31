@@ -6,7 +6,9 @@ import net.genesis.gemsandcrystals.block.ModBlocks;
 import net.genesis.gemsandcrystals.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
+import net.minecraft.client.data.models.model.ModelLocationUtils;
 import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.resources.Identifier;
 
 public class ModModelProvider extends FabricModelProvider {
     public ModModelProvider(FabricPackOutput output) {
@@ -21,6 +23,10 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createAmethystCluster(ModBlocks.MEDIUM_CITRINE_CLUSTER);
         blockModelGenerators.createAmethystCluster(ModBlocks.LARGE_CITRINE_CLUSTER);
         blockModelGenerators.createAmethystCluster(ModBlocks.FULL_GROWN_CITRINE_CLUSTER);
+
+        blockModelGenerators.createNonTemplateModelBlock(ModBlocks.POLISHING_WHEEL);
+        Identifier modelId = ModelLocationUtils.getModelLocation(ModBlocks.POLISHING_WHEEL);
+        blockModelGenerators.registerSimpleItemModel(ModBlocks.POLISHING_WHEEL, modelId);
     }
 
     @Override

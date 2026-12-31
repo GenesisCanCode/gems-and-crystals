@@ -4,6 +4,7 @@ f1dabada84062a78946c971eb612d934d0320d5a assets/gems-and-crystals/blockstates/ci
 ec7d13887bf6f8e12d3d7a66f1f8bec7ebc83717 assets/gems-and-crystals/blockstates/full_grown_citrine_cluster.json
 a656dff3454057976e0fb9ff796b20daa517f1b8 assets/gems-and-crystals/blockstates/large_citrine_cluster.json
 1c7eab579104014b645e4da0d4ee39e6cbecf911 assets/gems-and-crystals/blockstates/medium_citrine_cluster.json
+438deb3db9a5dbdeffb9c7bb9b3ceec167c113a5 assets/gems-and-crystals/blockstates/polishing_wheel.json
 910c4b783991fb2daa24eed5fd35665d4745af60 assets/gems-and-crystals/blockstates/small_citrine_cluster.json
 1e330e907146540baf13cff71ad4e57c5011a659 assets/gems-and-crystals/items/budding_citrine.json
 d429b694a0b1b6d3da1f486cf51809de69edc725 assets/gems-and-crystals/items/citrine_block.json
@@ -13,6 +14,7 @@ eb98206a85eefc8c6ed3d28d90b17366147d3652 assets/gems-and-crystals/items/citrine_
 0a5007a06a897c5e7ed6fc88a47ce6742448fde9 assets/gems-and-crystals/items/large_citrine_cluster.json
 9c4aaff6638a34d7e928c4d57a98aa93077297f1 assets/gems-and-crystals/items/medium_citrine_cluster.json
 00d8c0524766b876cc0fbfd6b4e14f24070b3c76 assets/gems-and-crystals/items/polished_citrine.json
+c93c8d7657cf7fdb24ec97bfecedd3e41fa33c22 assets/gems-and-crystals/items/polishing_wheel.json
 6e55d79ef73ea5fcf97bd5785c10add01e25a6e6 assets/gems-and-crystals/items/small_citrine_cluster.json
 cabedcabd003d860832751fb93f91bd9ce7ee118 assets/gems-and-crystals/models/block/budding_citrine.json
 b1517190f6ec9d094361ae338870e5810e10fd31 assets/gems-and-crystals/models/block/citrine_block.json

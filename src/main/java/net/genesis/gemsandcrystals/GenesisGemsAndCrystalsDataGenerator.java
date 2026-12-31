@@ -15,6 +15,7 @@ public class GenesisGemsAndCrystalsDataGenerator implements DataGeneratorEntrypo
 
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModBlockTagsProvider::new);
+		pack.addProvider(ModItemTagsProvider::new);
 		pack.addProvider(ModBlockLootTableProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
 		pack.addProvider(ModWorldgenProvider::new);

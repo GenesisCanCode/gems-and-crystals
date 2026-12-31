@@ -3,6 +3,7 @@ package net.genesis.gemsandcrystals.block;
 import net.genesis.gemsandcrystals.GenesisGemsAndCrystals;
 import net.genesis.gemsandcrystals.block.custom.BuddingCitrineBlock;
 import net.genesis.gemsandcrystals.block.custom.CitrineBlock;
+import net.genesis.gemsandcrystals.block.custom.PolishingWheelBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -23,11 +24,9 @@ public class ModBlocks {
     public static final Block CITRINE_BLOCK = registerBlock("citrine_block",
             properties -> new CitrineBlock(properties.strength(1.15f)
                     .requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
-
     public static final Block BUDDING_CITRINE = registerBlock("budding_citrine",
             properties -> new BuddingCitrineBlock(properties.strength(1.15f)
                     .requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
-
     public static final Block SMALL_CITRINE_CLUSTER = registerBlock("small_citrine_cluster",
             properties -> new AmethystClusterBlock(3, 6,
                     properties.sound(SoundType.AMETHYST).strength(1.5F).noOcclusion().pushReaction(PushReaction.POPPED)));
@@ -41,6 +40,9 @@ public class ModBlocks {
             properties -> new AmethystClusterBlock(7, 10,
                     properties.sound(SoundType.AMETHYST).strength(1.5F).noOcclusion().pushReaction(PushReaction.POPPED)
                             .lightLevel(state -> 5)));
+
+    public static final Block POLISHING_WHEEL = registerBlock("polishing_wheel",
+            properties -> new PolishingWheelBlock(properties.sound(SoundType.ANVIL).noOcclusion()));
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(GenesisGemsAndCrystals.MOD_ID, name))));

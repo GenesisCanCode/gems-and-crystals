@@ -8,5 +8,9 @@
   "block.gems-and-crystals.medium_citrine_cluster": "Medium Citrine Cluster",
   "block.gems-and-crystals.large_citrine_cluster": "Large Citrine Cluster",
   "block.gems-and-crystals.full_grown_citrine_cluster": "Full Grown Citrine Cluster",
+
+  "block.gems-and-crystals.polishing_wheel": "Polishing Wheel",
+
+  "tag.item.gems-and-crystals.can_be_polished": "Can Be Polished",
   "creativemodetab.gems-and-crystals.gems-and-crystals": "Gems and Crystals"
 }

@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.genesis.gemsandcrystals.block.ModBlocks;
 import net.genesis.gemsandcrystals.creativeModeTab.ModCreativeTabs;
 import net.genesis.gemsandcrystals.item.ModItems;
+import net.genesis.gemsandcrystals.util.Modtags;
 import net.genesis.gemsandcrystals.worldgen.ModPlacedFeatures;
 import net.minecraft.resources.Identifier;
 
@@ -21,6 +22,7 @@ public class GenesisGemsAndCrystals implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModCreativeTabs.initialise();
+		Modtags.initialise();
 		ModItems.initialise();
 		ModBlocks.initialize();
 

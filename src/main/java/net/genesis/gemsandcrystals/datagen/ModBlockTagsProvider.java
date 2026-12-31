@@ -21,7 +21,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.SMALL_CITRINE_CLUSTER.builtInRegistryHolder().key())
                 .add(ModBlocks.MEDIUM_CITRINE_CLUSTER.builtInRegistryHolder().key())
                 .add(ModBlocks.LARGE_CITRINE_CLUSTER.builtInRegistryHolder().key())
-                .add(ModBlocks.FULL_GROWN_CITRINE_CLUSTER.builtInRegistryHolder().key());
+                .add(ModBlocks.FULL_GROWN_CITRINE_CLUSTER.builtInRegistryHolder().key())
+                .add(ModBlocks.POLISHING_WHEEL.builtInRegistryHolder().key());
     }
 
 }

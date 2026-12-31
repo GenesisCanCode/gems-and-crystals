@@ -10,9 +10,11 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.level.block.Blocks;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -41,6 +43,16 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .define('A', ModItems.CITRINE_SHARD)
                         .unlockedBy(getHasName(ModItems.CITRINE_SHARD), has(ModItems.CITRINE_SHARD))
                         .save(output);
+
+                shaped(RecipeCategory.MISC, ModBlocks.POLISHING_WHEEL)
+                        .pattern(" AA")
+                        .pattern(" B ")
+                        .pattern("CCC")
+                        .define('A', Items.STICK)
+                        .define('B', ItemTags.LOGS_THAT_BURN)
+                        .define('C', Blocks.SMOOTH_STONE);
+
+
             }
         };
     }
