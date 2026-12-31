@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_citrine_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "gems-and-crystals:citrine_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "gems-and-crystals:citrine_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_citrine_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "gems-and-crystals:citrine_block"
+    ]
+  }
+}

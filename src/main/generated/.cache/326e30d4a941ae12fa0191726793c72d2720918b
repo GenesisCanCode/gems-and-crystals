@@ -1,0 +1,5 @@
+// 26.3	-999999999-01-01T00:00:00	Genesis' Gems and Crystals/ExampleModRecipeProvider
+a9af9de5e961ef21eb1c3ac142f513c63cae71cf data/gems-and-crystals/advancement/recipes/building_blocks/citrine_block.json
+adf3f44e1752913b2e3cc04d1e719e61e2c5841e data/gems-and-crystals/advancement/recipes/tools/citrine_charm.json
+06f08bf64060099fbdff476cd9785b8fe645c9e1 data/gems-and-crystals/recipe/citrine_block.json
+de63b6c117c2a329fe7ca3f76fb8468b1fedf8bb data/gems-and-crystals/recipe/citrine_charm.json

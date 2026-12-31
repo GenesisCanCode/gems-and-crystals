@@ -1,0 +1,7 @@
+// 26.3	-999999999-01-01T00:00:00	Genesis' Gems and Crystals/Block Loot Tables
+c25fb3273bcdd4ada7b09dd1b78b02b7a1e4f11b data/gems-and-crystals/loot_table/blocks/budding_citrine.json
+8197e05f8c036a35647e1ec086e122d79fa76b3a data/gems-and-crystals/loot_table/blocks/citrine_block.json
+337448d20f59b928c80e89c61fe3e7c2bb781f78 data/gems-and-crystals/loot_table/blocks/full_grown_citrine_cluster.json
+69741fef13ee705cea3b34aefa10565836e80c4f data/gems-and-crystals/loot_table/blocks/large_citrine_cluster.json
+f8c241701320a34c47ebcf7a8fc9100e9c6e2051 data/gems-and-crystals/loot_table/blocks/medium_citrine_cluster.json
+1e2521c41b9470b9a8ab7df7c973ee65a56df01f data/gems-and-crystals/loot_table/blocks/small_citrine_cluster.json

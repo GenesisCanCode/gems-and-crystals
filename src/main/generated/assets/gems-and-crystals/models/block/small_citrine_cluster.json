@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "gems-and-crystals:block/small_citrine_cluster"
+  }
+}

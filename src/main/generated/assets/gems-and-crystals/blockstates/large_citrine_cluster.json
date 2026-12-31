@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "gems-and-crystals:block/large_citrine_cluster",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "gems-and-crystals:block/large_citrine_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "gems-and-crystals:block/large_citrine_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "gems-and-crystals:block/large_citrine_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "gems-and-crystals:block/large_citrine_cluster"
+    },
+    "facing=west": {
+      "model": "gems-and-crystals:block/large_citrine_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

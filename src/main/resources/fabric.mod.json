@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "gems-and-crystals",
+	"version": "${version}",
+	"name": "Genesis' Gems and Crystals",
+	"description": "A mod that adds many gems and crystals to minceraft",
+	"authors": [
+		"Genesis"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/gems-and-crystals/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.genesis.gemsandcrystals.GenesisGemsAndCrystals"
+		],
+		"client": [
+			"net.genesis.gemsandcrystals.GenesisGemsAndCrystalsClient"
+		],
+		"fabric-datagen": [
+			"net.genesis.gemsandcrystals.GenesisGemsAndCrystalsDataGenerator"
+		]
+	},
+	"mixins": [
+		"gems-and-crystals.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
