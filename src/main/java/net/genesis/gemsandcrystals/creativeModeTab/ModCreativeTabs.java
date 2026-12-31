@@ -27,6 +27,7 @@ public class ModCreativeTabs {
                         output.accept(ModBlocks.MEDIUM_CITRINE_CLUSTER);
                         output.accept(ModBlocks.LARGE_CITRINE_CLUSTER);
                         output.accept(ModBlocks.FULL_GROWN_CITRINE_CLUSTER);
+                        output.accept(ModBlocks.POLISHING_WHEEL);
 
                     }).build());
 

@@ -26,7 +26,7 @@ public class PolishingWheelBlock extends Block {
         super(properties);
     }
 
-    private static final VoxelShape SHAPE = Block.box(1, 0, 1, 14, 8, 14);
+    private static final VoxelShape SHAPE = Block.box(1, 0, 1, 15, 8, 15);
 
     @Override
     protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {

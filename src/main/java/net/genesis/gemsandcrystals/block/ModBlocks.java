@@ -42,7 +42,7 @@ public class ModBlocks {
                             .lightLevel(state -> 5)));
 
     public static final Block POLISHING_WHEEL = registerBlock("polishing_wheel",
-            properties -> new PolishingWheelBlock(properties.sound(SoundType.ANVIL).noOcclusion()));
+            properties -> new PolishingWheelBlock(properties.sound(SoundType.NETHERITE_BLOCK).noOcclusion()));
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(GenesisGemsAndCrystals.MOD_ID, name))));
